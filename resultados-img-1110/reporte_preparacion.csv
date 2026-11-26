@@ -1,0 +1,11 @@
+Categoría,Archivo original,Lectura,Ancho original,Alto original,Ancho preparado,Alto preparado,Valor mínimo norm.,Valor máximo norm.,Evaluación
+cama,cama 1.jpg,OK,500,450,224,224,0.0,1.0,APROBADA
+cama,cama 2.jpg,OK,500,450,224,224,0.0,1.0,APROBADA
+cama,cama 3.jpg,OK,500,450,224,224,0.0,1.0,APROBADA
+cama,cama 4.jpg,OK,478,418,224,224,0.0,0.988,APROBADA
+cama,cama 5.png,OK,1254,1254,224,224,0.0,0.996,APROBADA
+sofa,sofa 1.jpg,OK,500,450,224,224,0.004,1.0,APROBADA
+sofa,sofa 2.jpg,OK,500,450,224,224,0.047,1.0,APROBADA
+sofa,sofa 3.jpg,OK,500,450,224,224,0.0,0.98,APROBADA
+sofa,sofa 4.jpg,OK,500,450,224,224,0.0,1.0,APROBADA
+sofa,sofa 5.jpg,OK,500,450,224,224,0.008,1.0,APROBADA
